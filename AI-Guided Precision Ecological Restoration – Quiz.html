@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI-Guided Precision Ecological Restoration – Quiz</title>
+<style>
+:root{--bg:#f4f7f4;--card:#fff;--ink:#14281f;--mut:#5b6b62;--pri:#0f4333;--soft:#dff0e6;--ok:#1b7f4b;--okbg:#d9f2e3;--bad:#b3261e;--badbg:#fbe0dd;--bd:#cfdcd3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a15;--card:#16261f;--ink:#e8f1ec;--mut:#9bb0a5;--pri:#5fcf9b;--soft:#1f3a2f;--ok:#6fe0a0;--okbg:#17402b;--bad:#ff8a80;--badbg:#4a1f1c;--bd:#2c4338}}
+:root[data-theme="dark"]{--bg:#0e1a15;--card:#16261f;--ink:#e8f1ec;--mut:#9bb0a5;--pri:#5fcf9b;--soft:#1f3a2f;--ok:#6fe0a0;--okbg:#17402b;--bad:#ff8a80;--badbg:#4a1f1c;--bd:#2c4338}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:16px}
+header{background:#0f4333;color:#fff;border-radius:14px;padding:18px;margin-bottom:14px}
+header h1{margin:0 0 4px;font-size:1.15rem;letter-spacing:.02em}header p{margin:0;font-size:.85rem;opacity:.85}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px}
+.bar{height:6px;background:var(--soft);border-radius:4px;margin-bottom:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pri);width:0;transition:width .3s}
+.meta{display:flex;justify-content:space-between;color:var(--mut);font-size:.85rem;margin-bottom:8px}
+h2{font-size:1.1rem;margin:0 0 14px}
+.opt{display:block;width:100%;text-align:left;margin:0 0 10px;padding:12px 14px;border:1.5px solid var(--bd);background:var(--card);color:var(--ink);border-radius:10px;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--pri)}.opt b{color:var(--pri);margin-right:8px}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.fb{min-height:1.5em;margin:4px 0 12px;font-weight:600}
+.btn{background:#0f4333;color:#fff;border:0;border-radius:10px;padding:12px 20px;font:inherit;font-weight:600;cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{background:#5fcf9b;color:#0e1a15}}
+.score{font-size:2.4rem;font-weight:700;color:var(--pri);margin:4px 0}
+.rev{margin:10px 0 0;padding:0;list-style:none;font-size:.9rem}.rev li{padding:6px 0;border-top:1px solid var(--bd)}
+footer{color:var(--mut);font-size:.8rem;text-align:center;margin-top:14px}
+html{-webkit-text-size-adjust:100%}img,svg{max-width:100%}
+.grp{display:inline-block;background:rgba(255,255,255,.16);border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+header h1{overflow-wrap:anywhere}header p{line-height:1.4}
+#o{display:grid;gap:10px}.opt{margin:0;min-height:48px}
+.src{margin-top:14px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 18px;font-size:.85rem;color:var(--mut)}
+.src h3{margin:0 0 6px;font-size:.95rem;color:var(--ink)}.src ol{margin:0;padding-left:1.2em}.src li{margin-bottom:8px}.src a{color:var(--pri);overflow-wrap:anywhere}
+@media (max-width:380px){main{padding:10px}.card{padding:14px}h2{font-size:1rem}}
+@media (min-width:600px){body{font-size:17px}main{max-width:760px;padding:28px}header{padding:24px 28px}header h1{font-size:1.5rem}.card{padding:28px}h2{font-size:1.3rem}.btn{padding:14px 28px}}
+@media (min-width:1000px){body{font-size:18px}main{max-width:1000px;padding:40px 24px}header h1{font-size:1.8rem}#o{grid-template-columns:1fr 1fr}.card{padding:36px}h2{font-size:1.45rem}.src{padding:18px 26px}}
+</style></head><body><main>
+<header><div class="grp">BCA Group 3</div><h1>AI-Guided Precision Ecological Restoration</h1><p>Topic: Application of AI in ecosystem restoration, habitat rehabilitation and nature-based recovery · Quick quiz · 10 questions</p></header>
+<div class="card" id="app"></div>
+<section class="src"><h3>Sources</h3><ol><li>Xiuqing, W., Pirasteh, S., Husain, H.J. et al. (2025). Leveraging machine learning for monitoring afforestation in mining areas: evaluating Tata Steel’s restoration efforts in Noamundi, India. <i>Environmental Monitoring and Assessment</i>, 197, 816. <a href="https://doi.org/10.1007/s10661-025-14294-x" target="_blank" rel="noopener">https://doi.org/10.1007/s10661-025-14294-x</a></li><li>Chen, X., Lu, D., Chen, T., Liu, T., Luo, Y., Liu, J., Wei, S. &amp; Liu, Y. (2024). Application research of fish-plant symbiosis technology in an urban lake: a case study of the environment remediation project with machine learning application. <i>Sustainability in Environment</i>, 9(1), 56–81. <a href="https://doi.org/10.22158/se.v9n1p56" target="_blank" rel="noopener">https://doi.org/10.22158/se.v9n1p56</a></li></ol></section><footer>BCA Group 3 · Based on the poster’s Noamundi (India) and Jiefang Park (China) case studies.</footer>
+</main>
+<script>
+var Q=[
+["What is the main purpose of AI-guided precision ecological restoration?",["To increase industrial production","To understand and restore damaged ecosystems","To develop urban infrastructure","To promote mining activities"],1],
+["Which of the following activities can damage forests, soil, lakes and wildlife habitats?",["Afforestation","Rainwater harvesting","Mining, pollution and urban development","Wildlife conservation"],2],
+["Which type of ecosystem is discussed in the Noamundi case study?",["Aquatic ecosystem","Marine ecosystem","Land ecosystem","Desert ecosystem"],2],
+["What is the main environmental problem caused by iron ore mining in Noamundi?",["Increase in rainfall","Disturbance of vegetation, soil and habitats","Increase in forest growth","Improvement in water quality"],1],
+["What was the area of the afforestation initiative mentioned in the Noamundi case study?",["100.5 hectares","150.5 hectares","165.5 hectares","200.5 hectares"],2],
+["Which sequence correctly represents the five stages of AI-guided restoration?",["Collect → Analyse → Process → Monitor → Act","Process → Collect → Act → Analyse → Monitor","Collect → Process → Analyse → Act → Monitor","Analyse → Collect → Monitor → Process → Act"],2],
+["What was the recorded water transparency in July 2022?",["1.54 cm","1.54 m","1.54 km","70%"],1],
+["Suppose AI predicts that a forest area has recovered, but field observations show poor sapling survival. What should researchers do?",["Accept the AI prediction without checking.","Ignore the field observations.","Verify the prediction using field data.","Stop monitoring the ecosystem."],2],
+["Which pair correctly matches the ecosystem with its restoration approach?",["Noamundi – Fish-plant symbiosis","Jiefang Park – Land-cover classification","Noamundi – Afforestation monitoring","Jiefang Park – Mining restoration"],2],
+["Which statement best expresses the central message of the infographic?",["Artificial Intelligence can completely replace human involvement in restoration.","Ecological restoration depends only on satellite technology.","AI can guide restoration, but restoring nature requires real-world action.","Machine learning alone can rebuild damaged ecosystems."],2]
+];
+var i=0,score=0,wrong=[],app=document.getElementById("app"),L="ABCD";
+function show(){
+ var q=Q[i];
+ app.innerHTML='<div class="bar"><i style="width:'+(i/Q.length*100)+'%"></i></div><div class="meta"><span>Question '+(i+1)+' of '+Q.length+'</span><span>Score: '+score+'</span></div><h2></h2><div id="o"></div><div class="fb" id="fb"></div><button class="btn" id="nx" style="display:none"></button>';
+ app.querySelector("h2").textContent=q[0];
+ var o=document.getElementById("o");
+ q[1].forEach(function(t,k){var b=document.createElement("button");b.className="opt";b.innerHTML="<b>"+L[k]+"</b>";b.appendChild(document.createTextNode(t));b.onclick=function(){pick(k)};o.appendChild(b)});
+}
+function pick(k){
+ var q=Q[i],bs=document.querySelectorAll(".opt"),fb=document.getElementById("fb");
+ bs.forEach(function(b){b.disabled=true});
+ bs[q[2]].classList.add("ok");
+ if(k===q[2]){score++;fb.textContent="Correct!";fb.style.color="var(--ok)"}
+ else{bs[k].classList.add("bad");wrong.push(i);fb.textContent="Not quite. The correct answer is "+L[q[2]]+".";fb.style.color="var(--bad)"}
+ var n=document.getElementById("nx");n.style.display="inline-block";n.textContent=i<Q.length-1?"Next question":"See my score";n.onclick=function(){i++;i<Q.length?show():end()};
+}
+function end(){
+ var msg=score>=9?"Excellent! You’ve got the big picture.":score>=6?"Good work! A quick look at the poster will fill the gaps.":"Have another look at the poster and try again.";
+ var h='<div class="bar"><i style="width:100%"></i></div><div class="meta"><span>Quiz complete</span></div><div class="score">'+score+' / '+Q.length+'</div><p>'+msg+'</p>';
+ if(wrong.length){h+='<p><b>Review:</b></p><ul class="rev">';wrong.forEach(function(w){h+='<li>Q'+(w+1)+': '+Q[w][1][Q[w][2]].replace(/</g,"&lt;")+'</li>'});h+='</ul>'}
+ h+='<p style="margin-top:16px"><button class="btn" id="rs">Try again</button></p>';
+ app.innerHTML=h;document.getElementById("rs").onclick=function(){i=0;score=0;wrong=[];show()};
+}
+show();
+</script></body></html>
